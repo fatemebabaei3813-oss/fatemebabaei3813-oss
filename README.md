@@ -93,9 +93,7 @@ A bioinformatics project focused on miRNA and lung cancer.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fatemebabaei3813-oss&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fatemebabaei3813-oss&layout=compact&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fatemebabaei3813-oss&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=fatemebabaei3813-oss&theme=tokyonight)
 
