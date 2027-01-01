@@ -6,9 +6,12 @@
 
 🔬 Researcher at BCRLab
 
-![Profile Views]([https://komarev.com/ghpvc/?username=fatemebabaei3813-oss&color=blue&style=flat-square](https://fatemebabaei3813-oss.github.io/))
+[![Profile Views](https://komarev.com/ghpvc/?username=fatemebabaei3813-oss&color=blue&style=flat-square)](https://github.com/fatemebabaei3813-oss)
 
-[LinkedIn](https://www.linkedin.com/in/fatemeh-babaei05) • [Email](mailto:fateme.babaei3813@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://fatemebabaei3813-oss.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fatemeh_Babaei-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatemeh-babaei05)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=DPKw-ssAAAAJ)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fateme.babaei3813@gmail.com)
 
 </div>
 
@@ -16,36 +19,43 @@
 
 ## 👩🏻‍💻 About Me
 
-I'm a Software Engineer and Python Developer with a passion for Artificial Intelligence, Machine Learning, Data Science, and Bioinformatics.
+I'm a Software Engineer and Python Developer passionate about
+Artificial Intelligence, Machine Learning, Data Science,
+and Bioinformatics.
 
 - 🔬 Researcher at **BCRLab**
-- 🧬 Interested in computational research and bioinformatics
-- 🤖 Exploring AI and machine learning
-- 🐍 Building practical projects with Python
-- 🌱 Continuously learning through research and hands-on projects
+- 🧬 Interested in computational biology and bioinformatics
+- 🤖 Exploring machine learning and deep learning
+- 🐍 Developing practical Python applications
+- 📊 Working on data-driven research projects
+- 🌱 Learning through research and hands-on development
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### Front-End Development
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### Data Science & Machine Learning
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ### Frameworks & Tools
+
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -60,10 +70,12 @@ I'm a Software Engineer and Python Developer with a passion for Artificial Intel
 
 ### 🧬 TCGA-BRCA PAM50 Ensemble Learning
 
-An ensemble learning framework for breast cancer molecular subtype classification using gene expression data.
+An ensemble learning framework for breast cancer molecular
+subtype classification using gene expression data.
 
-- Machine Learning and Ensemble Learning
+- Ensemble Learning
 - Nested Cross-Validation
+- Hyperparameter Optimization
 - SHAP Explainability
 - Robustness Analysis
 
@@ -77,7 +89,7 @@ A Python toolkit for biological sequence processing.
 
 ### 🧪 DNA & RNA Sequence Analyzer
 
-A web-based project for biological sequence analysis.
+A web-based application for biological sequence analysis.
 
 [View Project](https://github.com/fatemebabaei3813-oss/DNA-RNA-Sequence-Analyzer)
 
@@ -86,6 +98,22 @@ A web-based project for biological sequence analysis.
 A bioinformatics project focused on miRNA and lung cancer.
 
 [View Project](https://github.com/fatemebabaei3813-oss/LungCancer-miRNA)
+
+---
+
+## 📚 Research & Publications
+
+### 01. Machine Learning Benchmarking for Lung Cancer Classification and miRNA Biomarker Discovery
+
+[Read Article](https://ibhf.shandiz.ac.ir/article_259546.html)
+
+### 02. Consensus Multi-Algorithm Framework for Robust Biomarker Discovery: TCGA-SKCM Case Study
+
+[Read Article](https://ibhf.shandiz.ac.ir/article_251580.html)
+
+### 🎓 Academic Profile
+
+[Google Scholar](https://scholar.google.com/citations?user=DPKw-ssAAAAJ)
 
 ---
 
@@ -113,8 +141,8 @@ A bioinformatics project focused on miRNA and lung cancer.
 
 ## 📫 Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://fatemebabaei3813-oss.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fatemeh_Babaei-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatemeh-babaei05)
-
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fateme.babaei3813@gmail.com)
 
 ---
