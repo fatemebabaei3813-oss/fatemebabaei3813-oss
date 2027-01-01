@@ -67,7 +67,7 @@ and Bioinformatics.
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 ---
-
+</div>
 ## 🚀 Featured Projects
 
 ### 🧬 TCGA-BRCA PAM50 Ensemble Learning
@@ -128,7 +128,7 @@ A bioinformatics project focused on miRNA and lung cancer.
 ![GitHub Streak](https://streak-stats.demolab.com?user=fatemebabaei3813-oss&theme=tokyonight)
 
 </div>
-</div>
+
 ---
 
 ## 🌱 Currently Working On
