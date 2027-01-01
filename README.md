@@ -14,6 +14,7 @@
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fateme.babaei3813@gmail.com)
 
 
+</div>
 
 ---
 
@@ -32,6 +33,7 @@ and Bioinformatics.
 
 ---
 
+<div align="center">
 ## 🛠️ Tech Stack
 
 ### Programming Languages
@@ -126,7 +128,7 @@ A bioinformatics project focused on miRNA and lung cancer.
 ![GitHub Streak](https://streak-stats.demolab.com?user=fatemebabaei3813-oss&theme=tokyonight)
 
 </div>
-
+</div>
 ---
 
 ## 🌱 Currently Working On
@@ -156,4 +158,3 @@ A bioinformatics project focused on miRNA and lung cancer.
 
 Thanks for visiting my profile!
 
-</div>
