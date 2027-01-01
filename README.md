@@ -13,7 +13,7 @@
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=DPKw-ssAAAAJ)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fateme.babaei3813@gmail.com)
 
-</div>
+
 
 ---
 
@@ -144,6 +144,9 @@ A bioinformatics project focused on miRNA and lung cancer.
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://fatemebabaei3813-oss.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fatemeh_Babaei-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatemeh-babaei05)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fateme.babaei3813@gmail.com)
+
+
+</div>
 
 ---
 
