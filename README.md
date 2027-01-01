@@ -113,7 +113,7 @@ A bioinformatics project focused on miRNA and lung cancer.
 
 ### 🎓 Academic Profile
 
-[![Google Scholar](https://img.shields.io/badge/GOOGLE_SCHOLAR-172554?style=for-the-badge&logo=googlescholar&logoColor=8EC5FC)]([https://scholar.google.com/citations?user=DPKw-ssAAAAJ](https://scholar.google.com/citations?hl=fa&view_op=list_works&gmla=AERr9JHMrJJ7_BqYMTzrSm8OV9Tgqw2KuQx62AgEDjfMKqfUyQRZm3mjzY1T5G6Nek475aFQ3Y9j1kYjeUXlfnihvkmVu7QnrR0wI-qayUSXtPeV7Z9PFeeLACS79c94yom41sV0&user=-J9nUtsAAAAJ))
+[![Google Scholar](https://img.shields.io/badge/GOOGLE_SCHOLAR-172554?style=for-the-badge&logo=googlescholar&logoColor=8EC5FC)](https://scholar.google.com/citations?user=-J9nUtsAAAAJ&hl=fa)
 
 ---
 
