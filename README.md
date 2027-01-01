@@ -20,7 +20,7 @@
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-172554?style=for-the-badge&logo=githubpages&logoColor=8EC5FC)](https://fatemebabaei3813-oss.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-172554?style=for-the-badge&logo=linkedin&logoColor=8EC5FC)](https://www.linkedin.com/in/fatemeh-babaei05)
-[![Google Scholar](https://img.shields.io/badge/SCHOLAR-172554?style=for-the-badge&logo=googlescholar&logoColor=8EC5FC)](https://scholar.google.com/citations?user=DPKw-ssAAAAJ)
+[![Google Scholar](https://img.shields.io/badge/SCHOLAR-172554?style=for-the-badge&logo=googlescholar&logoColor=8EC5FC)](https://scholar.google.com/citations?user=-J9nUtsAAAAJ&hl=fa)
 [![Email](https://img.shields.io/badge/EMAIL-172554?style=for-the-badge&logo=gmail&logoColor=8EC5FC)](mailto:fateme.babaei3813@gmail.com)
 
 ---
