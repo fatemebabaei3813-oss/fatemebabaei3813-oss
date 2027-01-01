@@ -6,7 +6,7 @@
 
 🔬 Researcher at BCRLab
 
-![Profile Views](https://komarev.com/ghpvc/?username=fatemebabaei3813-oss&color=blue&style=flat-square)
+![Profile Views]([https://komarev.com/ghpvc/?username=fatemebabaei3813-oss&color=blue&style=flat-square](https://fatemebabaei3813-oss.github.io/))
 
 [LinkedIn](https://www.linkedin.com/in/fatemeh-babaei05) • [Email](mailto:fateme.babaei3813@gmail.com)
 
